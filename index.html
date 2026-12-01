@@ -1,228 +1,640 @@
-<div style="text-align:center;padding:20px;">
-  <button onclick="showCart()">
-    🛍️ Savatcha (<span id="cartCount">0</span>)
-  </button>
-</div>
 
-<div id="cartBox" style="display:none;text-align:center;padding:20px;">
-  <h2>Sizning savatchangiz</h2>
-  <div id="cartItems"></div>
-  <h3 id="total">Jami: 0 so‘m</h3>
-  <button onclick="checkout()">Buyurtma berish</button>
-</div>
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SEVINCH BIJOU | Jewelry Store</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: Georgia, serif;
-      background: #f8f3eb;
-      color: #59452f;
-    }
-    header {
-      text-align: center;
-      padding: 30px 15px;
-      background: #eee2d0;
-    }
-    header h1 {
-      color: #a77b42;
-      letter-spacing: 5px;
-      font-size: 32px;
-    }
-    nav {
-      padding: 18px;
-      text-align: center;
-      background: #fffaf3;
-    }
-    nav a {
-      color: #725735;
-      text-decoration: none;
-      margin: 12px;
-    }
-    .hero {
-      text-align: center;
-      padding: 90px 20px;
-      background: linear-gradient(120deg,#e9d9c2,#f9f2e8);
-    }
-    .hero h2 { font-size: 38px; margin-bottom: 15px; }
-    .hero p { margin-bottom: 25px; }
-    button {
-      background: #a77b42;
-      color: white;
-      border: none;
-      padding: 14px 28px;
-      cursor: pointer;
-      border-radius: 5px;
-    }
-    .products { padding: 45px 20px; text-align: center; }
-    .products h2 { margin-bottom: 25px; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
-      gap: 20px;
-      max-width: 1000px;
-      margin: auto;
-    }
-    .item {
-      background: white;
-      padding: 18px;
-      border-radius: 10px;
-    }
-    .item img {
-      width: 100%;
-      height: 200px;
-      object-fit: cover;
-      border-radius: 8px;
-    }
-    .item h3 { margin: 12px 0; }
-    .item p { margin-bottom: 12px; }
-    footer {
-      text-align: center;
-      padding: 25px;
-      background: #eee2d0;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEVINCH BIJOU | Premium Jewelry</title>
+
+<style>
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:Georgia,serif;
+  background:#faf7f2;
+  color:#493b30;
+}
+
+header {
+  background:#eee3d4;
+  padding:25px 6%;
+  text-align:center;
+}
+
+header h1 {
+  color:#a77b42;
+  letter-spacing:7px;
+  font-size:34px;
+}
+
+header p {
+  font-size:11px;
+  letter-spacing:4px;
+  margin-top:8px;
+}
+
+nav {
+  background:#fff;
+  padding:18px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:30px;
+  flex-wrap:wrap;
+  position:sticky;
+  top:0;
+  z-index:10;
+  box-shadow:0 2px 10px #00000008;
+}
+
+nav a {
+  text-decoration:none;
+  color:#59452f;
+  font-size:14px;
+}
+
+nav a:hover { color:#bd8b4c; }
+
+.hero {
+  min-height:490px;
+  display:flex;
+  align-items:center;
+  padding:70px 10%;
+  background:linear-gradient(90deg,#e9dccb,#f9f3ea);
+}
+
+.hero-content { max-width:550px; }
+
+.hero h2 {
+  font-size:48px;
+  line-height:1.2;
+  margin-bottom:20px;
+  color:#77562f;
+}
+
+.hero p {
+  font-size:17px;
+  line-height:1.8;
+  margin-bottom:28px;
+}
+
+.btn {
+  display:inline-block;
+  background:#a77b42;
+  color:white;
+  border:0;
+  padding:14px 27px;
+  text-decoration:none;
+  cursor:pointer;
+  border-radius:4px;
+  transition:.3s;
+}
+
+.btn:hover {
+  background:#79552c;
+  transform:translateY(-2px);
+}
+
+section { scroll-margin-top:75px; }
+
+.benefits {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  padding:45px 8%;
+  text-align:center;
+  background:white;
+}
+
+.benefit h3 {
+  color:#a77b42;
+  margin-bottom:10px;
+}
+
+.benefit p {
+  font-size:14px;
+  line-height:1.6;
+}
+
+.products {
+  padding:65px 7%;
+  text-align:center;
+}
+
+.section-title {
+  font-size:32px;
+  color:#8c6637;
+  margin-bottom:12px;
+}
+
+.subtitle {
+  color:#8c8175;
+  margin-bottom:30px;
+}
+
+.filters {
+  margin-bottom:25px;
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.filters button {
+  padding:10px 20px;
+  border:1px solid #c7a77c;
+  color:#79552c;
+  background:transparent;
+  cursor:pointer;
+  border-radius:20px;
+}
+
+.filters button:hover,
+.filters button.active {
+  background:#a77b42;
+  color:white;
+}
+
+.search {
+  padding:12px;
+  width:min(100%,350px);
+  border:1px solid #d8c8b4;
+  border-radius:5px;
+  margin-bottom:25px;
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+  max-width:1150px;
+  margin:auto;
+}
+
+.item {
+  background:white;
+  padding:15px;
+  border-radius:9px;
+  box-shadow:0 5px 20px #00000008;
+  transition:.3s;
+}
+
+.item:hover { transform:translateY(-5px); }
+
+.item img {
+  width:100%;
+  height:230px;
+  object-fit:cover;
+  border-radius:7px;
+}
+
+.item h3 {
+  margin:15px 0 9px;
+}
+
+.price {
+  color:#a77b42;
+  font-weight:bold;
+  margin-bottom:14px;
+}
+
+.special {
+  padding:65px 8%;
+  background:#eee2d0;
+  text-align:center;
+}
+
+.special h2 {
+  font-size:32px;
+  color:#8c6637;
+  margin-bottom:15px;
+}
+
+.special p {
+  line-height:1.8;
+  margin-bottom:20px;
+}
+
+.care {
+  padding:65px 8%;
+  text-align:center;
+  background:white;
+}
+
+.care-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:25px;
+  margin-top:30px;
+}
+
+.care-card {
+  background:#faf7f2;
+  padding:25px;
+  border-radius:8px;
+}
+
+.care-card h3 {
+  color:#a77b42;
+  margin-bottom:12px;
+}
+
+.cart-section {
+  padding:35px 15px;
+  text-align:center;
+  background:#eee3d4;
+}
+
+.cart-box {
+  display:none;
+  max-width:650px;
+  margin:25px auto 0;
+  background:white;
+  padding:25px;
+  border-radius:10px;
+}
+
+.cart-row {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  padding:14px 0;
+  border-bottom:1px solid #eee;
+}
+
+.cart-row button {
+  background:#a77b42;
+  color:white;
+  border:0;
+  padding:7px 11px;
+  cursor:pointer;
+  border-radius:4px;
+}
+
+.cart-total {
+  margin:20px 0;
+  font-size:21px;
+  font-weight:bold;
+}
+
+.contact {
+  padding:60px 20px;
+  text-align:center;
+}
+
+.contact p {
+  margin:12px;
+}
+
+footer {
+  background:#59452f;
+  color:white;
+  padding:35px 15px;
+  text-align:center;
+  line-height:2;
+}
+
+#checkoutForm {
+  display:none;
+  max-width:450px;
+  margin:20px auto;
+  text-align:left;
+}
+
+#checkoutForm input,
+#checkoutForm textarea {
+  display:block;
+  width:100%;
+  padding:12px;
+  margin:12px 0;
+  border:1px solid #d8c8b4;
+  border-radius:5px;
+  font-family:inherit;
+}
+
+@media(max-width:650px) {
+  header h1 {font-size:26px;}
+  nav {gap:15px;}
+  .hero {padding:65px 7%;min-height:370px;}
+  .hero h2 {font-size:34px;}
+  .benefits {grid-template-columns:1fr;}
+  .products {padding:45px 5%;}
+}
+</style>
 </head>
+
 <body>
-  <header>
-    <h1>SEVINCH BIJOU</h1>
-    <p>JEWELRY • BEAUTY • ELEGANCE</p>
-  </header>
 
-  <nav>
-    <a href="#">Bosh sahifa</a>
-    <a href="#products">Mahsulotlar</a>
-    <a href="#contact">Aloqa</a>
-  </nav>
+<header>
+  <h1>SEVINCH BIJOU</h1>
+  <p>JEWELRY • BEAUTY • ELEGANCE</p>
+</header>
 
-  <section class="hero">
+<nav>
+  <a href="#">Bosh sahifa</a>
+  <a href="#products">Mahsulotlar</a>
+  <a href="#special">Takliflar</a>
+  <a href="#care">Parvarish</a>
+  <a href="#contact">Aloqa</a>
+  <a href="#cart">🛍 Savatcha (<span id="cartCount">0</span>)</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
     <h2>Go‘zalligingizga nafis jilo!</h2>
-    <p>Har bir ayol uchun o‘ziga xos nafislik.</p>
-    <a href="#products"><button>Xarid qilish</button></a>
-  </section>
+    <p>
+      Har bir ayol uchun o‘ziga xos nafislik.
+      SEVINCH BIJOU bilan uslubingizni yanada
+      go‘zal va betakror qiling.
+    </p>
+    <a href="#products" class="btn">Kolleksiyani ko‘rish</a>
+  </div>
+</section>
 
-  <section class="products" id="products">
-    <h2>Bizning kolleksiyamiz</h2>
-    <div class="grid">
-      <div class="item">
-        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=500" alt="Zirak">
-        <h3>Elegant zirak</h3>
-        <p>85 000 so‘m</p>
-       <button onclick="addToCart('Elegant zirak', 85000)">
-  Savatchaga qo‘shish
-</button>
-      </div>
-      <div class="item">
-        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=500" alt="Bilaguzuk">
-        <h3>Oltin bilaguzuk</h3>
-        <p>120 000 so‘m</p>
-       <button onclick="addToCart('Oltin bilaguzuk', 120000)">
-  Savatchaga qo‘shish
-</button>
-      </div>
-      <div class="item">
-        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500" alt="Marjon">
-        <h3>Nafis marjon</h3>
-        <p>150 000 so‘m</p>
-       <button onclick="addToCart('Nafis marjon', 150000)">
-  Savatchaga qo‘shish
-</button>
-      </div>
+<section class="benefits">
+  <div class="benefit">
+    <h3>✧ Sifatli mahsulotlar</h3>
+    <p>Har bir mahsulotga alohida e'tibor.</p>
+  </div>
+  <div class="benefit">
+    <h3>♡ Nafis dizayn</h3>
+    <p>Har qanday obrazga mos taqinchoqlar.</p>
+  </div>
+  <div class="benefit">
+    <h3>♧ Qulay xarid</h3>
+    <p>Sevimli mahsulotlaringizni onlayn tanlang.</p>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <h2 class="section-title">Bizning kolleksiyamiz</h2>
+  <p class="subtitle">Siz uchun eng nafis va chiroyli taqinchoqlar</p>
+
+  <input class="search" id="search"
+  placeholder="Mahsulot qidirish..." oninput="filterProducts()">
+
+  <div class="filters">
+    <button class="active" onclick="setCategory('all',this)">Barchasi</button>
+    <button onclick="setCategory('zirak',this)">Ziraklar</button>
+    <button onclick="setCategory('uzuk',this)">Uzuklar</button>
+    <button onclick="setCategory('bilaguzuk',this)">Bilaguzuklar</button>
+    <button onclick="setCategory('marjon',this)">Marjonlar</button>
+  </div>
+
+  <div class="grid" id="productGrid"></div>
+</section>
+
+<section class="special" id="special">
+  <h2>Maxsus takliflar</h2>
+  <p>
+    SEVINCH BIJOU kolleksiyasidan o‘zingizga va
+    yaqinlaringizga nafis sovg‘alar tanlang.
+    Go‘zallik har bir detalda!
+  </p>
+  <a href="#products" class="btn">Xarid qilish</a>
+</section>
+
+<section class="care" id="care">
+  <h2 class="section-title">Taqinchoqlar parvarishi</h2>
+  <p class="subtitle">Sevimli taqinchoqlaringizni uzoq vaqt chiroyli saqlang</p>
+
+  <div class="care-grid">
+    <div class="care-card">
+      <h3>01. Toza saqlash</h3>
+      <p>Taqinchoqlarni muntazam yumshoq mato bilan arting.</p>
     </div>
-  </section>
+    <div class="care-card">
+      <h3>02. Namlikdan asrash</h3>
+      <p>Suv va kimyoviy vositalardan ehtiyot qiling.</p>
+    </div>
+    <div class="care-card">
+      <h3>03. Alohida saqlash</h3>
+      <p>Buyumlarni alohida qutilarda saqlash tavsiya etiladi.</p>
+    </div>
+  </div>
+</section>
 
-  <footer id="contact">
-    <h3>SEVINCH BIJOU</h3>
-    <p>Bizni tanlaganingiz uchun rahmat!</p>
-  </footer>
-</body>
-  
+<section class="cart-section" id="cart">
+  <h2>🛍 Sizning savatchangiz</h2>
+  <button class="btn" onclick="showCart()">Savatchani ko‘rish</button>
+
+  <div class="cart-box" id="cartBox">
+    <div id="cartItems"></div>
+    <div class="cart-total" id="total">Jami: 0 so‘m</div>
+    <button class="btn" onclick="checkout()">Buyurtma berish</button>
+
+    <form id="checkoutForm" onsubmit="submitOrder(event)">
+      <h3>Buyurtma ma'lumotlari</h3>
+      <input id="customerName" placeholder="Ismingiz" required>
+      <input id="customerPhone" type="tel" placeholder="Telefon raqamingiz" required>
+      <textarea id="customerAddress" placeholder="Manzilingiz" required></textarea>
+      <button class="btn" type="submit">Buyurtmani yuborish</button>
+    </form>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Biz bilan bog‘laning</h2>
+  <p>SEVINCH BIJOU — nafislik va go‘zallik manzili.</p>
+  <p>📞 Telefon: Telefon raqamingizni kiriting</p>
+  <p>📍 Manzil: Manzilingizni kiriting</p>
+</section>
+
+<footer>
+  <h2>SEVINCH BIJOU</h2>
+  <p>JEWELRY • BEAUTY • ELEGANCE</p>
+  <p>© 2026 SEVINCH BIJOU. Barcha huquqlar himoyalangan.</p>
+</footer>
+
 <script>
-let cart = [];
+const products = [
+  {id:1,name:"Elegant zirak",price:85000,cat:"zirak",
+   img:"https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=500"},
+  {id:2,name:"Oltin bilaguzuk",price:120000,cat:"bilaguzuk",
+   img:"https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=500"},
+  {id:3,name:"Nafis marjon",price:150000,cat:"marjon",
+   img:"https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500"},
+  {id:4,name:"Klassik uzuk",price:95000,cat:"uzuk",
+   img:"https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=500"},
+  {id:5,name:"Zamonaviy zirak",price:110000,cat:"zirak",
+   img:"https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=500"},
+  {id:6,name:"Nafis bilaguzuk",price:135000,cat:"bilaguzuk",
+   img:"https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=500"},
+  {id:7,name:"Marvarid marjon",price:175000,cat:"marjon",
+   img:"https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500"},
+  {id:8,name:"Elegant uzuk",price:125000,cat:"uzuk",
+   img:"https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=500"}
+];
 
-function addToCart(name, price) {
-  cart.push({name, price});
-  document.getElementById("cartCount").textContent = cart.length;
+let cart = [];
+let category = "all";
+
+function formatPrice(price) {
+  return price.toLocaleString("uz-UZ") + " so‘m";
+}
+
+function displayProducts(list) {
+  const grid = document.getElementById("productGrid");
+  grid.innerHTML = "";
+
+  if (!list.length) {
+    grid.innerHTML = "<p>Mahsulot topilmadi.</p>";
+    return;
+  }
+
+  list.forEach(p => {
+    grid.innerHTML += `
+      <div class="item">
+        <img src="${p.img}" alt="${p.name}" loading="lazy">
+        <h3>${p.name}</h3>
+        <p class="price">${formatPrice(p.price)}</p>
+        <button class="btn" onclick="addToCart(${p.id})">
+          Savatchaga qo‘shish
+        </button>
+      </div>`;
+  });
+}
+
+function filterProducts() {
+  const query = document.getElementById("search").value.toLowerCase();
+
+  const result = products.filter(p =>
+    (category === "all" || p.cat === category) &&
+    p.name.toLowerCase().includes(query)
+  );
+
+  displayProducts(result);
+}
+
+function setCategory(cat,button) {
+  category = cat;
+
+  document.querySelectorAll(".filters button").forEach(b =>
+    b.classList.remove("active")
+  );
+
+  button.classList.add("active");
+  filterProducts();
+}
+
+function addToCart(id) {
+  const product = products.find(p => p.id === id);
+  const existing = cart.find(p => p.id === id);
+
+  if (existing) {
+    existing.qty++;
+  } else {
+    cart.push({...product,qty:1});
+  }
+
   renderCart();
-  alert(name + " savatchaga qo‘shildi!");
+  alert(product.name + " savatchaga qo‘shildi!");
+}
+
+function renderCart() {
+  document.getElementById("cartCount").textContent =
+    cart.reduce((sum,p) => sum + p.qty,0);
+
+  const box = document.getElementById("cartItems");
+  box.innerHTML = "";
+
+  if (!cart.length) {
+    box.innerHTML = "<p>Savatchangiz hozircha bo‘sh.</p>";
+  }
+
+  cart.forEach(p => {
+    box.innerHTML += `
+      <div class="cart-row">
+        <div>
+          <b>${p.name}</b><br>
+          ${formatPrice(p.price)} × ${p.qty}
+        </div>
+        <div>
+          <button onclick="changeQty(${p.id},-1)">−</button>
+          <button onclick="changeQty(${p.id},1)">+</button>
+          <button onclick="removeItem(${p.id})">✕</button>
+        </div>
+      </div>`;
+  });
+
+  const total = cart.reduce((sum,p) =>
+    sum + p.price*p.qty,0);
+
+  document.getElementById("total").textContent =
+    "Jami: " + formatPrice(total);
+}
+
+function changeQty(id,amount) {
+  const item = cart.find(p => p.id === id);
+  if (!item) return;
+
+  item.qty += amount;
+
+  if (item.qty <= 0) {
+    cart = cart.filter(p => p.id !== id);
+  }
+
+  renderCart();
+}
+
+function removeItem(id) {
+  cart = cart.filter(p => p.id !== id);
+  renderCart();
 }
 
 function showCart() {
   const box = document.getElementById("cartBox");
   box.style.display =
-    box.style.display === "none" ? "block" : "none";
+    box.style.display === "block" ? "none" : "block";
   renderCart();
 }
-
-function renderCart() {
-  document.getElementById("cartItems").innerHTML =
-    cart.map((item, i) =>
-      `<p>${item.name} — ${item.price.toLocaleString()} so‘m
-      <button onclick="removeItem(${i})">O‘chirish</button></p>`
-    ).join("");
-
-  const total = cart.reduce((sum, item) => sum + item.price, 0);
-  document.getElementById("total").textContent =
-    "Jami: " + total.toLocaleString() + " so‘m";
-}
-
-function removeItem(index) {
-  cart.splice(index, 1);
-  document.getElementById("cartCount").textContent = cart.length;
-  renderCart();
-}
-
 
 function checkout() {
-  if (cart.length === 0) {
-    alert("Savatchangiz bo‘sh!");
+  if (!cart.length) {
+    alert("Avval savatchaga mahsulot qo‘shing!");
     return;
   }
 
-  const name = prompt("Ismingizni kiriting:");
-  if (!name) return;
-
-  const phone = prompt("Telefon raqamingizni kiriting:");
-  if (!phone) return;
-
-  const products = cart.map(item =>
-    item.name + " - " + item.price.toLocaleString() + " so‘m"
-  ).join("\n");
-
-  const total = cart.reduce(
-    (sum, item) => sum + item.price, 0
-  );
-
-  const message =
-    "SEVINCH BIJOU BUYURTMASI\n" +
-    "Ism: " + name + "\n" +
-    "Telefon: " + phone + "\n" +
-    products + "\n" +
-    "Jami: " + total.toLocaleString() + " so‘m";
-
-  window.open(
-    "https://www.instagram.com/farhod0vnaa_/",
-    "_blank"
-  );
-
-  if (navigator.clipboard && window.isSecureContext) {
-    navigator.clipboard.writeText(message)
-      .then(() => alert(
-        "Buyurtma nusxalandi! Instagram Direct'ga kirib, xabarni yuboring."
-      ))
-      .catch(() => prompt("Buyurtma matnini nusxalang:", message));
-  } else {
-    prompt("Buyurtma matnini nusxalang:", message);
-  }
+  document.getElementById("checkoutForm").style.display = "block";
 }
 
-  alert("Buyurtmangiz tayyor! Keyingi bosqichda Telegramga ulaymiz.");
+function submitOrder(event) {
+  event.preventDefault();
 
+  if (!cart.length) return;
+
+  const name = document.getElementById("customerName").value;
+  const phone = document.getElementById("customerPhone").value;
+  const address = document.getElementById("customerAddress").value;
+
+  const total = cart.reduce((sum,p) =>
+    sum + p.price*p.qty,0);
+
+  const order = cart.map(p =>
+    `${p.name} - ${p.qty} dona - ${formatPrice(p.price*p.qty)}`
+  ).join("\n");
+
+  const message =
+    `YANGI BUYURTMA - SEVINCH BIJOU\n\n` +
+    `Ism: ${name}\nTelefon: ${phone}\nManzil: ${address}\n\n` +
+    `${order}\n\nJami: ${formatPrice(total)}`;
+
+  alert("Buyurtma ma'lumotlari tayyorlandi. Buyurtmani qabul qilish uchun saytga aloqa tizimini ulash kerak.");
+
+  console.log(message);
+}
+
+displayProducts(products);
+renderCart();
 </script>
-</body>
 
+</body>
 </html>
+
