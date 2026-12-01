@@ -213,49 +213,57 @@ placeholder="Mahsulot qidirish..." oninput="filterProducts()">
 
 // 40 TA MAHSULOT — HAR BIR KATEGORIYADAN 10 TADAN
 const products = [
-{id:1,name:"Elegant zirak",price:85000,cat:"zirak",img:"https://images.unsplash.com/photo-1670953491625-c3ce26aeb555?auto=format&fit=crop&w=700&q=85"},
-{id:2,name:"Kristall zirak",price:95000,cat:"zirak",img:"https://images.unsplash.com/photo-1665159882377-385d68d2bdff?auto=format&fit=crop&w=700&q=85"},
-{id:3,name:"Nafis oltin zirak",price:110000,cat:"zirak",img:"https://images.unsplash.com/photo-1705326454933-9685fc6888e1?auto=format&fit=crop&w=700&q=85"},
-{id:4,name:"Marvarid zirak",price:125000,cat:"zirak",img:"https://images.unsplash.com/photo-1645993261661-dde7f59f25b1?auto=format&fit=crop&w=700&q=85"},
-{id:5,name:"Klassik zirak",price:75000,cat:"zirak",img:"https://images.unsplash.com/photo-1769078595478-5f756986b818?auto=format&fit=crop&w=700&q=85"},
-{id:6,name:"Yulduzcha zirak",price:90000,cat:"zirak",img:"https://images.unsplash.com/photo-1652949714701-1be8cdac08d0?auto=format&fit=crop&w=700&q=85"},
-{id:7,name:"Romantik zirak",price:105000,cat:"zirak",img:"https://images.unsplash.com/photo-1735810921168-0ad15579620d?auto=format&fit=crop&w=700&q=85"},
-{id:8,name:"Luks zirak",price:145000,cat:"zirak",img:"https://images.unsplash.com/photo-1727990865600-91f8cb8b0168?auto=format&fit=crop&w=700&q=85"},
-{id:9,name:"Mini zirak",price:65000,cat:"zirak",img:"https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=85"},
-{id:10,name:"Shahona zirak",price:160000,cat:"zirak",img:"https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=85"},
 
-{id:11,name:"Oltin bilaguzuk",price:120000,cat:"bilaguzuk",img:"https://images.unsplash.com/photo-1582389197545-5ed8c7d602f6?auto=format&fit=crop&w=700&q=85"},
-{id:12,name:"Nafis bilaguzuk",price:135000,cat:"bilaguzuk",img:"https://images.unsplash.com/photo-1618522755367-bcbb050438b6?auto=format&fit=crop&w=700&q=85"},
-{id:13,name:"Kristall bilaguzuk",price:145000,cat:"bilaguzuk",img:"https://images.unsplash.com/photo-1606293926249-ed22e446d476?auto=format&fit=crop&w=700&q=85"},
-{id:14,name:"Klassik bilaguzuk",price:95000,cat:"bilaguzuk",img:"https://images.unsplash.com/photo-1663079899584-64acea4d6858?auto=format&fit=crop&w=700&q=85"},
-{id:15,name:"Marvarid bilaguzuk",price:155000,cat:"bilaguzuk",img:"https://images.unsplash.com/photo-1689367436414-7acc3fdc3e2a?auto=format&fit=crop&w=700&q=85"},
-{id:16,name:"Zamonaviy bilaguzuk",price:110000,cat:"bilaguzuk",img:"https://images.unsplash.com/photo-1694617232492-3c804e06f234?auto=format&fit=crop&w=700&q=85"},
-{id:17,name:"Yurakcha bilaguzuk",price:125000,cat:"bilaguzuk",img:"https://images.unsplash.com/photo-1723144290281-de6d80a79028?auto=format&fit=crop&w=700&q=85"},
-{id:18,name:"Luks bilaguzuk",price:180000,cat:"bilaguzuk",img:"https://images.unsplash.com/photo-1770394644046-c875d8c42714?auto=format&fit=crop&w=700&q=85"},
-{id:19,name:"Minimal bilaguzuk",price:85000,cat:"bilaguzuk",img:"https://images.unsplash.com/photo-1777999802051-f6f0296e76af?auto=format&fit=crop&w=700&q=85"},
-{id:20,name:"Shahona bilaguzuk",price:195000,cat:"bilaguzuk",img:"https://images.unsplash.com/photo-1721206624468-2b3496c3bcfc?auto=format&fit=crop&w=700&q=85"},
+const products = [
+  // 10 TA ZIRAK
+  {id:1,name:"Elegant zirak",price:85000,cat:"zirak",img:"https://images.pexels.com/photos/7992684/pexels-photo-7992684.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:2,name:"Kristall zirak",price:95000,cat:"zirak",img:"https://images.pexels.com/photos/16055233/pexels-photo-16055233.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:3,name:"Nafis oltin zirak",price:110000,cat:"zirak",img:"https://images.pexels.com/photos/13595292/pexels-photo-13595292.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:4,name:"Marvarid zirak",price:125000,cat:"zirak",img:"https://images.pexels.com/photos/12145058/pexels-photo-12145058.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:5,name:"Klassik zirak",price:75000,cat:"zirak",img:"https://images.pexels.com/photos/12585697/pexels-photo-12585697.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:6,name:"Yulduzcha zirak",price:90000,cat:"zirak",img:"https://images.pexels.com/photos/7419523/pexels-photo-7419523.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:7,name:"Romantik zirak",price:105000,cat:"zirak",img:"https://images.pexels.com/photos/12194361/pexels-photo-12194361.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:8,name:"Luks zirak",price:145000,cat:"zirak",img:"https://images.pexels.com/photos/20943477/pexels-photo-20943477.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:9,name:"Mini zirak",price:65000,cat:"zirak",img:"https://images.pexels.com/photos/11139357/pexels-photo-11139357.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:10,name:"Shahona zirak",price:160000,cat:"zirak",img:"https://images.pexels.com/photos/33936420/pexels-photo-33936420.jpeg?auto=compress&cs=tinysrgb&w=800"},
 
-{id:21,name:"Klassik uzuk",price:95000,cat:"uzuk",img:"https://images.unsplash.com/photo-1673823258465-d9160aa4ed63?auto=format&fit=crop&w=700&q=85"},
-{id:22,name:"Olmos ko‘rinishidagi uzuk",price:180000,cat:"uzuk",img:"https://images.unsplash.com/photo-1631070213273-49fc58b72cb3?auto=format&fit=crop&w=700&q=85"},
-{id:23,name:"Nafis uzuk",price:115000,cat:"uzuk",img:"https://images.unsplash.com/photo-1668619323457-e7306bb4fc91?auto=format&fit=crop&w=700&q=85"},
-{id:24,name:"Yurakcha uzuk",price:105000,cat:"uzuk",img:"https://images.unsplash.com/photo-1694868015527-a99f3ea048fb?auto=format&fit=crop&w=700&q=85"},
-{id:25,name:"Oltin rangli uzuk",price:130000,cat:"uzuk",img:"https://images.unsplash.com/photo-1584126321309-46d2a53adda0?auto=format&fit=crop&w=700&q=85"},
-{id:26,name:"Marvarid uzuk",price:145000,cat:"uzuk",img:"https://images.unsplash.com/photo-1573676048557-2460971838c5?auto=format&fit=crop&w=700&q=85"},
-{id:27,name:"Zamonaviy uzuk",price:90000,cat:"uzuk",img:"https://images.unsplash.com/photo-1515168746408-0f924dbb5c39?auto=format&fit=crop&w=700&q=85"},
-{id:28,name:"Luks uzuk",price:210000,cat:"uzuk",img:"https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=85"},
-{id:29,name:"Minimal uzuk",price:75000,cat:"uzuk",img:"https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=700&q=85"},
-{id:30,name:"Shahona uzuk",price:250000,cat:"uzuk",img:"https://images.unsplash.com/photo-1788495545073-51161449ca9e?auto=format&fit=crop&w=700&q=85"},
+  // 10 TA BILAGUZUK
+  {id:11,name:"Oltin bilaguzuk",price:120000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/38827915/pexels-photo-38827915.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:12,name:"Nafis bilaguzuk",price:135000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/28933801/pexels-photo-28933801.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:13,name:"Kristall bilaguzuk",price:145000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/28933800/pexels-photo-28933800.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:14,name:"Klassik bilaguzuk",price:95000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/34399145/pexels-photo-34399145.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:15,name:"Marvarid bilaguzuk",price:155000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/34399138/pexels-photo-34399138.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:16,name:"Zamonaviy bilaguzuk",price:110000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/34399141/pexels-photo-34399141.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:17,name:"Yurakcha bilaguzuk",price:125000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/34399065/pexels-photo-34399065.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:18,name:"Luks bilaguzuk",price:180000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/12194237/pexels-photo-12194237.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:19,name:"Minimal bilaguzuk",price:85000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/35270148/pexels-photo-35270148.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:20,name:"Shahona bilaguzuk",price:195000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/37401988/pexels-photo-37401988.jpeg?auto=compress&cs=tinysrgb&w=800"},
 
-{id:31,name:"Nafis marjon",price:150000,cat:"marjon",img:"https://images.unsplash.com/photo-1773929269191-813b7eca6954?auto=format&fit=crop&w=700&q=85"},
-{id:32,name:"Oltin marjon",price:185000,cat:"marjon",img:"https://images.unsplash.com/photo-1771515411694-57fb626159d1?auto=format&fit=crop&w=700&q=85"},
-{id:33,name:"Marvarid marjon",price:175000,cat:"marjon",img:"https://images.unsplash.com/photo-1569397288884-4d43d6738fbd?auto=format&fit=crop&w=700&q=85"},
-{id:34,name:"Yurakcha marjon",price:125000,cat:"marjon",img:"https://images.unsplash.com/photo-1623303179820-de8ec58b03dc?auto=format&fit=crop&w=700&q=85"},
-{id:35,name:"Kristall marjon",price:160000,cat:"marjon",img:"https://images.unsplash.com/photo-1679019940045-afc562b4ee11?auto=format&fit=crop&w=700&q=85"},
-{id:36,name:"Klassik marjon",price:140000,cat:"marjon",img:"https://images.unsplash.com/photo-1564616836577-9bd4ece8c1f5?auto=format&fit=crop&w=700&q=85"},
-{id:37,name:"Zamonaviy marjon",price:155000,cat:"marjon",img:"https://images.unsplash.com/photo-1726825990567-73f6d3597cdb?auto=format&fit=crop&w=700&q=85"},
-{id:38,name:"Luks marjon",price:220000,cat:"marjon",img:"https://images.unsplash.com/photo-1758995115857-2de1eb6283d0?auto=format&fit=crop&w=700&q=85"},
-{id:39,name:"Minimal marjon",price:100000,cat:"marjon",img:"https://images.unsplash.com/photo-1708221382764-299d9e3ad257?auto=format&fit=crop&w=700&q=85"},
-{id:40,name:"Shahona marjon",price:250000,cat:"marjon",img:"https://images.unsplash.com/photo-1721290750167-9a5a8c011a43?auto=format&fit=crop&w=700&q=85"}
+  // 10 TA UZUK
+  {id:21,name:"Klassik uzuk",price:95000,cat:"uzuk",img:"https://images.pexels.com/photos/38909368/pexels-photo-38909368.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:22,name:"Olmos ko‘rinishidagi uzuk",price:180000,cat:"uzuk",img:"https://images.pexels.com/photos/15871502/pexels-photo-15871502.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:23,name:"Nafis uzuk",price:115000,cat:"uzuk",img:"https://images.pexels.com/photos/12320902/pexels-photo-12320902.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:24,name:"Yurakcha uzuk",price:105000,cat:"uzuk",img:"https://images.pexels.com/photos/30541177/pexels-photo-30541177.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:25,name:"Oltin rangli uzuk",price:130000,cat:"uzuk",img:"https://images.pexels.com/photos/7827851/pexels-photo-7827851.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:26,name:"Marvarid uzuk",price:145000,cat:"uzuk",img:"https://images.pexels.com/photos/4166457/pexels-photo-4166457.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:27,name:"Zamonaviy uzuk",price:90000,cat:"uzuk",img:"https://images.pexels.com/photos/30541174/pexels-photo-30541174.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:28,name:"Luks uzuk",price:210000,cat:"uzuk",img:"https://images.pexels.com/photos/37769382/pexels-photo-37769382.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:29,name:"Minimal uzuk",price:75000,cat:"uzuk",img:"https://images.pexels.com/photos/16274872/pexels-photo-16274872.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:30,name:"Shahona uzuk",price:250000,cat:"uzuk",img:"https://images.pexels.com/photos/17069421/pexels-photo-17069421.jpeg?auto=compress&cs=tinysrgb&w=800"},
+
+  // 10 TA MARJON
+  {id:31,name:"Nafis marjon",price:150000,cat:"marjon",img:"https://images.pexels.com/photos/13292423/pexels-photo-13292423.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:32,name:"Oltin marjon",price:185000,cat:"marjon",img:"https://images.pexels.com/photos/8100401/pexels-photo-8100401.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:33,name:"Marvarid marjon",price:175000,cat:"marjon",img:"https://images.pexels.com/photos/33342839/pexels-photo-33342839.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:34,name:"Yurakcha marjon",price:125000,cat:"marjon",img:"https://images.pexels.com/photos/13292955/pexels-photo-13292955.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:35,name:"Kristall marjon",price:160000,cat:"marjon",img:"https://images.pexels.com/photos/19288675/pexels-photo-19288675.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:36,name:"Klassik marjon",price:140000,cat:"marjon",img:"https://images.pexels.com/photos/29013500/pexels-photo-29013500.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:37,name:"Zamonaviy marjon",price:155000,cat:"marjon",img:"https://images.pexels.com/photos/17368714/pexels-photo-17368714.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:38,name:"Luks marjon",price:220000,cat:"marjon",img:"https://images.pexels.com/photos/25283500/pexels-photo-25283500.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:39,name:"Minimal marjon",price:100000,cat:"marjon",img:"https://images.pexels.com/photos/12194386/pexels-photo-12194386.jpeg?auto=compress&cs=tinysrgb&w=800"},
+  {id:40,name:"Shahona marjon",price:250000,cat:"marjon",img:"https://images.pexels.com/photos/38702130/pexels-photo-38702130.jpeg?auto=compress&cs=tinysrgb&w=800"}
+];
+
 ];
 
 let cart = [];
