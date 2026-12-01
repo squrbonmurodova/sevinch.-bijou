@@ -165,7 +165,6 @@ placeholder="Mahsulot qidirish..." oninput="filterProducts()">
 
 <button class="btn" onclick="checkout()">Buyurtma berish</button>
 
-<!-- MANZIL KIRITISH FORMASI -->
 <form id="checkoutForm" onsubmit="submitOrder(event)">
 <h3>📦 Yetkazib berish ma'lumotlari</h3>
 
@@ -214,7 +213,6 @@ placeholder="Mahsulot qidirish..." oninput="filterProducts()">
 // 40 TA MAHSULOT — HAR BIR KATEGORIYADAN 10 TADAN
 const products = [
 
-const products = [
   // 10 TA ZIRAK
   {id:1,name:"Elegant zirak",price:85000,cat:"zirak",img:"https://images.pexels.com/photos/7992684/pexels-photo-7992684.jpeg?auto=compress&cs=tinysrgb&w=800"},
   {id:2,name:"Kristall zirak",price:95000,cat:"zirak",img:"https://images.pexels.com/photos/16055233/pexels-photo-16055233.jpeg?auto=compress&cs=tinysrgb&w=800"},
@@ -264,28 +262,26 @@ const products = [
   {id:40,name:"Shahona marjon",price:250000,cat:"marjon",img:"https://images.pexels.com/photos/38702130/pexels-photo-38702130.jpeg?auto=compress&cs=tinysrgb&w=800"}
 ];
 
-];
-
 let cart = [];
 let category = "all";
 
-function formatPrice(price) {
-return price.toLocaleString("uz-UZ") + " so‘m";
+function formatPrice(price){
+return price.toLocaleString("uz-UZ")+" so‘m";
 }
 
-function displayProducts(list) {
-const grid = document.getElementById("productGrid");
-grid.innerHTML = "";
+function displayProducts(list){
+const grid=document.getElementById("productGrid");
+grid.innerHTML="";
 
-if (!list.length) {
-grid.innerHTML = "<p>Mahsulot topilmadi.</p>";
+if(!list.length){
+grid.innerHTML="<p>Mahsulot topilmadi.</p>";
 return;
 }
 
-list.forEach(p => {
-const card = document.createElement("div");
-card.className = "item";
-card.innerHTML = `
+list.forEach(p=>{
+const card=document.createElement("div");
+card.className="item";
+card.innerHTML=`
 <img src="${p.img}" alt="${p.name}" loading="lazy">
 <h3>${p.name}</h3>
 <p class="price">${formatPrice(p.price)}</p>
@@ -296,53 +292,53 @@ grid.appendChild(card);
 });
 }
 
-function filterProducts() {
-const query = document.getElementById("search").value.toLowerCase();
-const result = products.filter(p =>
-(category === "all" || p.cat === category) &&
+function filterProducts(){
+const query=document.getElementById("search").value.toLowerCase();
+const result=products.filter(p=>
+(category==="all"||p.cat===category)&&
 p.name.toLowerCase().includes(query)
 );
 displayProducts(result);
 }
 
-function setCategory(cat,button) {
-category = cat;
-document.querySelectorAll(".filters button").forEach(b =>
+function setCategory(cat,button){
+category=cat;
+document.querySelectorAll(".filters button").forEach(b=>
 b.classList.remove("active")
 );
 button.classList.add("active");
 filterProducts();
 }
 
-function addToCart(id) {
-const product = products.find(p => p.id === id);
-if (!product) return;
+function addToCart(id){
+const product=products.find(p=>p.id===id);
+if(!product)return;
 
-const existing = cart.find(p => p.id === id);
-if (existing) {
+const existing=cart.find(p=>p.id===id);
+if(existing){
 existing.qty++;
-} else {
+}else{
 cart.push({...product,qty:1});
 }
 renderCart();
-alert(product.name + " savatchaga qo‘shildi!");
+alert(product.name+" savatchaga qo‘shildi!");
 }
 
-function renderCart() {
-document.getElementById("cartCount").textContent =
-cart.reduce((sum,p) => sum + p.qty,0);
+function renderCart(){
+document.getElementById("cartCount").textContent=
+cart.reduce((sum,p)=>sum+p.qty,0);
 
-const box = document.getElementById("cartItems");
-box.innerHTML = "";
+const box=document.getElementById("cartItems");
+box.innerHTML="";
 
-if (!cart.length) {
-box.innerHTML = "<p>Savatchangiz hozircha bo‘sh.</p>";
+if(!cart.length){
+box.innerHTML="<p>Savatchangiz hozircha bo‘sh.</p>";
 }
 
-cart.forEach(p => {
-const row = document.createElement("div");
-row.className = "cart-row";
-row.innerHTML = `
+cart.forEach(p=>{
+const row=document.createElement("div");
+row.className="cart-row";
+row.innerHTML=`
 <div>
 <b>${p.name}</b><br>
 ${formatPrice(p.price)} × ${p.qty}
@@ -355,99 +351,91 @@ ${formatPrice(p.price)} × ${p.qty}
 box.appendChild(row);
 });
 
-const total = cart.reduce((sum,p) =>
-sum + p.price*p.qty,0);
-
-document.getElementById("total").textContent =
-"Jami: " + formatPrice(total);
+const total=cart.reduce((sum,p)=>sum+p.price*p.qty,0);
+document.getElementById("total").textContent=
+"Jami: "+formatPrice(total);
 }
 
-function changeQty(id,amount) {
-const item = cart.find(p => p.id === id);
-if (!item) return;
+function changeQty(id,amount){
+const item=cart.find(p=>p.id===id);
+if(!item)return;
 
-item.qty += amount;
-if (item.qty <= 0) {
-cart = cart.filter(p => p.id !== id);
+item.qty+=amount;
+if(item.qty<=0){
+cart=cart.filter(p=>p.id!==id);
 }
 renderCart();
 }
 
-function removeItem(id) {
-cart = cart.filter(p => p.id !== id);
+function removeItem(id){
+cart=cart.filter(p=>p.id!==id);
 renderCart();
 }
 
-function showCart() {
-const box = document.getElementById("cartBox");
-box.style.display =
-box.style.display === "block" ? "none" : "block";
+function showCart(){
+const box=document.getElementById("cartBox");
+box.style.display=box.style.display==="block"?"none":"block";
 renderCart();
 }
 
-function checkout() {
-if (!cart.length) {
+function checkout(){
+if(!cart.length){
 alert("Avval savatchaga mahsulot qo‘shing!");
 return;
 }
-
-document.getElementById("checkoutForm").style.display = "block";
+document.getElementById("checkoutForm").style.display="block";
 document.getElementById("checkoutForm").scrollIntoView({
 behavior:"smooth",
 block:"center"
 });
 }
 
-function submitOrder(event) {
+function submitOrder(event){
 event.preventDefault();
 
-if (!cart.length) {
+if(!cart.length){
 alert("Savatchangiz bo‘sh!");
 return;
 }
 
-const name = document.getElementById("customerName").value.trim();
-const phone = document.getElementById("customerPhone").value.trim();
-const city = document.getElementById("customerCity").value.trim();
-const district = document.getElementById("customerDistrict").value.trim();
-const address = document.getElementById("customerAddress").value.trim();
-const landmark = document.getElementById("customerLandmark").value.trim();
-const comment = document.getElementById("customerComment").value.trim();
+const name=document.getElementById("customerName").value.trim();
+const phone=document.getElementById("customerPhone").value.trim();
+const city=document.getElementById("customerCity").value.trim();
+const district=document.getElementById("customerDistrict").value.trim();
+const address=document.getElementById("customerAddress").value.trim();
+const landmark=document.getElementById("customerLandmark").value.trim();
+const comment=document.getElementById("customerComment").value.trim();
 
-if (!name || !phone || !city || !district || !address) {
+if(!name||!phone||!city||!district||!address){
 alert("Iltimos, barcha majburiy maydonlarni to‘ldiring!");
 return;
 }
 
-const total = cart.reduce((sum,p) =>
-sum + p.price*p.qty,0);
+const total=cart.reduce((sum,p)=>sum+p.price*p.qty,0);
 
-const items = cart.map(p =>
+const items=cart.map(p=>
 `${p.name} — ${p.qty} dona — ${formatPrice(p.price*p.qty)}`
 ).join("\n");
 
-const message =
-"🌸 SEVINCH BIJOU — YANGI BUYURTMA\n\n" +
-"Ism: " + name + "\n" +
-"Telefon: " + phone + "\n" +
-"Viloyat/Shahar: " + city + "\n" +
-"Tuman: " + district + "\n" +
-"Manzil: " + address + "\n" +
-"Mo‘ljal: " + (landmark || "Ko‘rsatilmagan") + "\n" +
-"Izoh: " + (comment || "Yo‘q") + "\n\n" +
-"MAHSULOTLAR:\n" + items + "\n\n" +
-"UMUMIY TO‘LOV: " + formatPrice(total);
+const message=
+"🌸 SEVINCH BIJOU — YANGI BUYURTMA\n\n"+
+"Ism: "+name+"\n"+
+"Telefon: "+phone+"\n"+
+"Viloyat/Shahar: "+city+"\n"+
+"Tuman: "+district+"\n"+
+"Manzil: "+address+"\n"+
+"Mo‘ljal: "+(landmark||"Ko‘rsatilmagan")+"\n"+
+"Izoh: "+(comment||"Yo‘q")+"\n\n"+
+"MAHSULOTLAR:\n"+items+"\n\n"+
+"UMUMIY TO‘LOV: "+formatPrice(total);
 
-alert("Buyurtma ma'lumotlari tayyor!\n\n" + message);
+alert("Buyurtma ma'lumotlari tayyorlandi.\n\n"+message);
 console.log(message);
 }
 
 displayProducts(products);
 renderCart();
-
 </script>
+
 </body>
 </html>
-
-
-
