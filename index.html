@@ -430,9 +430,9 @@ footer {
     <div class="cart-total" id="total">Jami: 0 so‘m</div>
     <button class="btn" onclick="checkout()">Buyurtma berish</button>
 
-    <form id="checkoutForm" onsubmit="submitOrder(event)">
-      <h3>Buyurtma ma'lumotlari</h3>
-      <input id="customerName" placeholder="Ismingiz" required>
+  const products = [
+
+const products = [
       <input id="customerPhone" type="tel" placeholder="Telefon raqamingiz" required>
       <textarea id="customerAddress" placeholder="Manzilingiz" required></textarea>
       <button class="btn" type="submit">Buyurtmani yuborish</button>
@@ -640,36 +640,49 @@ function checkout() {
   document.getElementById("checkoutForm").style.display = "block";
 }
 
+
 function submitOrder(event) {
   event.preventDefault();
 
-  if (!cart.length) return;
+  if (cart.length === 0) {
+    alert("Savatchangiz bo‘sh!");
+    return;
+  }
 
-  const name = document.getElementById("customerName").value;
-  const phone = document.getElementById("customerPhone").value;
-  const address = document.getElementById("customerAddress").value;
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("customerPhone").value.trim();
+  const city = document.getElementById("customerCity").value.trim();
+  const district = document.getElementById("customerDistrict").value.trim();
+  const address = document.getElementById("customerAddress").value.trim();
+  const landmark = document.getElementById("customerLandmark").value.trim();
+  const comment = document.getElementById("customerComment").value.trim();
 
-  const total = cart.reduce((sum,p) =>
-    sum + p.price*p.qty,0);
+  if (!name || !phone || !city || !district || !address) {
+    alert("Iltimos, barcha majburiy maydonlarni to‘ldiring!");
+    return;
+  }
 
-  const order = cart.map(p =>
-    `${p.name} - ${p.qty} dona - ${formatPrice(p.price*p.qty)}`
+  const total = cart.reduce(
+    (sum, p) => sum + p.price * p.qty, 0
+  );
+
+  const items = cart.map(p =>
+    `${p.name} — ${p.qty} dona — ${formatPrice(p.price * p.qty)}`
   ).join("\n");
 
   const message =
-    `YANGI BUYURTMA - SEVINCH BIJOU\n\n` +
-    `Ism: ${name}\nTelefon: ${phone}\nManzil: ${address}\n\n` +
-    `${order}\n\nJami: ${formatPrice(total)}`;
+    "🌸 SEVINCH BIJOU — YANGI BUYURTMA\n\n" +
+    "Ism: " + name + "\n" +
+    "Telefon: " + phone + "\n" +
+    "Viloyat/Shahar: " + city + "\n" +
+    "Tuman: " + district + "\n" +
+    "Manzil: " + address + "\n" +
+    "Mo‘ljal: " + (landmark || "Ko‘rsatilmagan") + "\n" +
+    "Izoh: " + (comment || "Yo‘q") + "\n\n" +
+    "MAHSULOTLAR:\n" + items + "\n\n" +
+    "UMUMIY TO‘LOV: " + formatPrice(total);
 
-  alert("Buyurtma ma'lumotlari tayyorlandi. Buyurtmani qabul qilish uchun saytga aloqa tizimini ulash kerak.");
+  alert("Buyurtma ma'lumotlari tayyor!\n\n" + message);
 
   console.log(message);
 }
-
-displayProducts(products);
-renderCart();
-</script>
-
-</body>
-</html>
-
