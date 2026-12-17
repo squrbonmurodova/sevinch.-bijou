@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="uz">
 <head>
@@ -13,60 +12,81 @@ body{font-family:Georgia,serif;background:#faf7f2;color:#493b30}
 header{background:#eee3d4;padding:25px 6%;text-align:center}
 header h1{color:#a77b42;letter-spacing:7px;font-size:34px}
 header p{font-size:11px;letter-spacing:4px;margin-top:8px}
-nav{background:#fff;padding:18px;display:flex;justify-content:center;align-items:center;gap:25px;flex-wrap:wrap;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px #00000008}
+nav{background:white;padding:16px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap;position:sticky;top:0;z-index:10}
 nav a{text-decoration:none;color:#59452f;font-size:14px}
-nav a:hover{color:#bd8b4c}
-.hero{min-height:420px;display:flex;align-items:center;padding:70px 10%;background:linear-gradient(90deg,#e9dccb,#f9f3ea)}
+.hero{min-height:400px;display:flex;align-items:center;padding:60px 10%;background:linear-gradient(90deg,#e9dccb,#f9f3ea)}
 .hero-content{max-width:570px}
-.hero h2{font-size:46px;line-height:1.2;margin-bottom:20px;color:#77562f}
-.hero p{font-size:17px;line-height:1.8;margin-bottom:28px}
-.btn{display:inline-block;background:#a77b42;color:white;border:0;padding:13px 23px;text-decoration:none;cursor:pointer;border-radius:4px;transition:.2s;font-family:inherit}
-.btn:hover{background:#79552c;transform:translateY(-2px)}
+.hero h2{font-size:44px;color:#77562f;margin-bottom:20px}
+.hero p{font-size:17px;line-height:1.8;margin-bottom:25px}
+.btn{display:inline-block;background:#a77b42;color:white;border:0;padding:12px 22px;text-decoration:none;cursor:pointer;border-radius:4px;font-family:inherit}
+.btn:hover{background:#79552c}
 section{scroll-margin-top:75px}
 .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:40px 8%;text-align:center;background:white}
 .benefit h3{color:#a77b42;margin-bottom:10px}
 .benefit p{font-size:14px;line-height:1.6}
-.products{padding:60px 6%;text-align:center}
-.section-title{font-size:32px;color:#8c6637;margin-bottom:12px}
+.products{padding:55px 6%;text-align:center}
+.section-title{font-size:30px;color:#8c6637;margin-bottom:12px}
 .subtitle{color:#8c8175;margin-bottom:25px}
-.search{padding:13px;width:min(100%,370px);border:1px solid #d8c8b4;border-radius:5px;margin:0 auto 22px;display:block;font:inherit}
-.filters{margin-bottom:28px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-.filters button{padding:10px 20px;border:1px solid #c7a77c;color:#79552c;background:transparent;cursor:pointer;border-radius:20px;font:inherit}
-.filters button:hover,.filters button.active{background:#a77b42;color:white}
+.search{padding:13px;width:min(100%,370px);border:1px solid #d8c8b4;border-radius:5px;margin:0 auto 20px;display:block;font:inherit}
+.filters{margin-bottom:20px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.filters button{padding:10px 18px;border:1px solid #c7a77c;color:#79552c;background:transparent;cursor:pointer;border-radius:20px;font:inherit}
+.filters button.active,.filters button:hover{background:#a77b42;color:white}
+.sort-label{display:block;margin:15px auto 25px}
+.sort-label select,.simple-form input,.simple-form select,.simple-form textarea,.promo-row input{padding:11px;border:1px solid #d8c8b4;border-radius:5px;font:inherit;background:white}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px;max-width:1200px;margin:auto}
-.item{background:white;padding:14px;border-radius:9px;box-shadow:0 5px 20px #00000008;transition:.2s}
-.item:hover{transform:translateY(-4px)}
-.item img{width:100%;height:230px;object-fit:cover;border-radius:7px;background:#eee}
+.item{background:white;padding:14px;border-radius:9px;box-shadow:0 5px 20px #00000008}
+.item img{width:100%;height:230px;object-fit:cover;border-radius:7px}
 .item h3{margin:13px 0 8px;font-size:18px}
 .price{color:#a77b42;font-weight:bold;margin-bottom:13px}
-.special{padding:60px 8%;background:#eee2d0;text-align:center}
-.special h2{font-size:32px;color:#8c6637;margin-bottom:15px}
+.heart-btn{display:block;width:100%;margin-bottom:9px;padding:9px;border:1px solid #c7a77c;border-radius:4px;background:#fff8ef;color:#8c6637;cursor:pointer;font:inherit}
+.special{padding:55px 8%;background:#eee2d0;text-align:center}
+.special h2{font-size:30px;color:#8c6637;margin-bottom:15px}
 .special p{line-height:1.8;margin-bottom:20px}
-.care{padding:60px 8%;text-align:center;background:white}
+.care{padding:55px 8%;text-align:center;background:white}
 .care-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px;margin-top:28px}
 .care-card{background:#faf7f2;padding:25px;border-radius:8px}
 .care-card h3{color:#a77b42;margin-bottom:12px}
 .cart-section{padding:40px 15px;text-align:center;background:#eee3d4}
-.cart-box{display:none;max-width:760px;margin:22px auto 0;background:white;padding:24px;border-radius:10px}
+.cart-box{display:none;max-width:760px;margin:22px auto;background:white;padding:24px;border-radius:10px}
 .cart-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid #eee;text-align:left}
 .cart-row button{background:#a77b42;color:white;border:0;padding:7px 11px;cursor:pointer;border-radius:4px;margin-left:3px}
-.cart-total{margin:20px 0;font-size:21px;font-weight:bold}
+.cart-total{margin:20px 0;font-size:20px;font-weight:bold}
 #checkoutForm{display:none;max-width:500px;margin:22px auto;text-align:left;background:#faf7f2;padding:20px;border-radius:8px}
-#checkoutForm h3{margin-bottom:12px;color:#8c6637}
+#checkoutForm h3{margin:18px 0 10px;color:#8c6637}
 #checkoutForm label{display:block;margin-top:12px;font-size:14px}
-#checkoutForm input,#checkoutForm textarea{display:block;width:100%;padding:12px;margin:7px 0;border:1px solid #d8c8b4;border-radius:5px;font:inherit;background:white}
-#checkoutForm textarea{min-height:85px;resize:vertical}
+#checkoutForm input:not([type=radio]):not([type=checkbox]),#checkoutForm textarea{display:block;width:100%;padding:12px;margin:7px 0;border:1px solid #d8c8b4;border-radius:5px;font:inherit;background:white}
+#checkoutForm textarea{min-height:85px}
+.extra-section{padding:50px 8%;text-align:center;background:white}
+.extra-section:nth-of-type(even){background:#faf7f2}
+.extra-section>p{margin:12px 0}
+.promo-row{display:flex;gap:10px;justify-content:center;align-items:center;max-width:520px;margin:15px auto;flex-wrap:wrap}
+.promo-row input{flex:1;min-width:190px}
+.simple-form{max-width:500px;margin:20px auto;display:grid;gap:10px;text-align:left}
+.simple-form textarea{min-height:90px}
+.reviews-list{max-width:700px;margin:20px auto;display:grid;gap:12px}
+.review-card,.admin-order{background:#faf7f2;padding:16px;border-radius:7px;text-align:left}
+.review-card p{margin:8px 0}
+.review-card b{color:#8c6637}
+.small-note,.payment-note{font-size:13px;color:#776b60;line-height:1.6}
+.admin-order{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:10px auto;max-width:800px;flex-wrap:wrap}
+.admin-order select{padding:8px;border:1px solid #d8c8b4;border-radius:4px}
+#adminArea{max-width:850px;margin:20px auto}
+#adminArea h3{margin:22px 0 10px;color:#8c6637}
+#promoMessage,#trackingResult{font-weight:bold;margin:10px auto;max-width:600px}
 .contact{padding:55px 20px;text-align:center}
 .contact p{margin:12px}
 footer{background:#59452f;color:white;padding:30px 15px;text-align:center;line-height:2}
 @media(max-width:650px){
  header h1{font-size:25px;letter-spacing:4px}
- nav{gap:13px}
- .hero{padding:55px 7%;min-height:340px}
- .hero h2{font-size:34px}
+ nav{gap:12px}
+ .hero{padding:50px 7%;min-height:330px}
+ .hero h2{font-size:33px}
  .benefits{grid-template-columns:1fr}
- .products{padding:42px 5%}
+ .products{padding:40px 5%}
  .cart-row{align-items:flex-start;flex-direction:column}
+ .promo-row{flex-direction:column}
+ .promo-row input,.promo-row button{width:100%}
+ .admin-order{flex-direction:column;align-items:flex-start}
 }
 </style>
 </head>
@@ -85,6 +105,10 @@ footer{background:#59452f;color:white;padding:30px 15px;text-align:center;line-h
 <a href="#care">Parvarish</a>
 <a href="#contact">Aloqa</a>
 <a href="#cart">🛍 Savatcha (<span id="cartCount">0</span>)</a>
+<a href="#products" onclick="showFavorites();return false">♡ Sevimlilar (<span id="favoriteCount">0</span>)</a>
+<a href="#tracking">Buyurtma holati</a>
+<a href="#reviews">Sharhlar</a>
+<a href="#admin">Admin</a>
 </nav>
 
 <section class="hero">
@@ -114,8 +138,7 @@ footer{background:#59452f;color:white;padding:30px 15px;text-align:center;line-h
 <h2 class="section-title">Bizning kolleksiyamiz</h2>
 <p class="subtitle">Siz uchun eng nafis va chiroyli taqinchoqlar</p>
 
-<input class="search" id="search"
-placeholder="Mahsulot qidirish..." oninput="filterProducts()">
+<input class="search" id="search" placeholder="Mahsulot qidirish..." oninput="filterProducts()">
 
 <div class="filters">
 <button class="active" onclick="setCategory('all',this)">Barchasi</button>
@@ -124,6 +147,15 @@ placeholder="Mahsulot qidirish..." oninput="filterProducts()">
 <button onclick="setCategory('bilaguzuk',this)">Bilaguzuklar</button>
 <button onclick="setCategory('marjon',this)">Marjonlar</button>
 </div>
+
+<label class="sort-label">Saralash:
+<select id="sortSelect">
+<option value="default">Odatiy tartib</option>
+<option value="cheap">Avval arzonlari</option>
+<option value="expensive">Avval qimmatlari</option>
+<option value="name">Nomi bo‘yicha</option>
+</select>
+</label>
 
 <div class="grid" id="productGrid"></div>
 </section>
@@ -137,24 +169,13 @@ placeholder="Mahsulot qidirish..." oninput="filterProducts()">
 <section class="care" id="care">
 <h2 class="section-title">Taqinchoqlar parvarishi</h2>
 <p class="subtitle">Sevimli taqinchoqlaringizni uzoq vaqt chiroyli saqlang</p>
-
 <div class="care-grid">
-<div class="care-card">
-<h3>01. Toza saqlash</h3>
-<p>Taqinchoqlarni muntazam yumshoq mato bilan arting.</p>
-</div>
-<div class="care-card">
-<h3>02. Namlikdan asrash</h3>
-<p>Suv va kimyoviy vositalardan ehtiyot qiling.</p>
-</div>
-<div class="care-card">
-<h3>03. Alohida saqlash</h3>
-<p>Buyumlarni alohida qutilarda saqlash tavsiya etiladi.</p>
-</div>
+<div class="care-card"><h3>01. Toza saqlash</h3><p>Taqinchoqlarni muntazam yumshoq mato bilan arting.</p></div>
+<div class="care-card"><h3>02. Namlikdan asrash</h3><p>Suv va kimyoviy vositalardan ehtiyot qiling.</p></div>
+<div class="care-card"><h3>03. Alohida saqlash</h3><p>Buyumlarni alohida qutilarda saqlash tavsiya etiladi.</p></div>
 </div>
 </section>
 
-<!-- SAVATCHA VA BUYURTMA FORMASI -->
 <section class="cart-section" id="cart">
 <h2>🛍 Sizning savatchangiz</h2>
 <button class="btn" onclick="showCart()">Savatchani ko‘rish</button>
@@ -162,34 +183,117 @@ placeholder="Mahsulot qidirish..." oninput="filterProducts()">
 <div class="cart-box" id="cartBox">
 <div id="cartItems"></div>
 <div class="cart-total" id="total">Jami: 0 so‘m</div>
-
 <button class="btn" onclick="checkout()">Buyurtma berish</button>
 
 <form id="checkoutForm" onsubmit="submitOrder(event)">
-<h3>📦 Yetkazib berish ma'lumotlari</h3>
+<h3>📦 Buyurtma ma'lumotlari</h3>
 
-<label for="customerName">Ism va familiya *</label>
+<label>Ism va familiya *</label>
 <input id="customerName" type="text" placeholder="Ism va familiyangiz" required>
 
-<label for="customerPhone">Telefon raqami *</label>
+<label>Telefon raqami *</label>
 <input id="customerPhone" type="tel" placeholder="+998 90 123 45 67" required>
 
-<label for="customerCity">Viloyat yoki shahar *</label>
+<label>Telegram username</label>
+<input id="customerTelegram" type="text" placeholder="@username">
+
+<label>Qo‘shimcha telefon</label>
+<input id="customerPhone2" type="tel" placeholder="+998...">
+
+<h3>🚚 Yetkazib berish ma'lumotlari</h3>
+
+<label>Viloyat yoki shahar *</label>
 <input id="customerCity" type="text" placeholder="Masalan: Toshkent shahri" required>
 
-<label for="customerDistrict">Tuman *</label>
+<label>Tuman *</label>
 <input id="customerDistrict" type="text" placeholder="Tuman nomi" required>
 
-<label for="customerAddress">Ko‘cha va uy raqami *</label>
+<label>Ko‘cha va uy raqami *</label>
 <input id="customerAddress" type="text" placeholder="Ko‘cha, uy raqami" required>
 
-<label for="customerLandmark">Mo‘ljal</label>
+<label>Mo‘ljal</label>
 <input id="customerLandmark" type="text" placeholder="Masalan: maktab yonida">
 
-<label for="customerComment">Qo‘shimcha izoh</label>
-<textarea id="customerComment" placeholder="Buyurtma bo‘yicha qo‘shimcha izoh"></textarea>
+<h3>💳 To‘lov turi</h3>
+<label><input type="radio" name="payment" checked> Yetkazib berilganda naqd pul</label>
+<p class="payment-note">Hozircha haqiqiy onlayn to‘lov ulanmagan. To‘lov buyurtma yetkazilganda naqd pul orqali amalga oshiriladi.</p>
+
+<h3>🏷️ Promo-kod</h3>
+<div class="promo-row">
+<input id="promoCode" type="text" placeholder="Promo-kodni kiriting">
+<button class="btn" type="button" onclick="applyPromo()">Qo‘llash</button>
+</div>
+<p id="promoMessage"></p>
+
+<h3>🎁 Qo‘shimcha xizmatlar</h3>
+<label><input type="checkbox" id="giftWrap"> Sovg‘a qadoqlash (+10 000 so‘m)</label>
+
+<label>Qo‘shimcha izoh</label>
+<textarea id="customerComment" placeholder="Buyurtmangiz haqida izoh yozing"></textarea>
+
+<div class="order-total">
+<p id="deliveryInfo">Yetkazib berish: 20 000 so‘m</p>
+<p id="giftInfo">Sovg‘a qadoqlash: 0 so‘m</p>
+<h3 id="finalTotal">Jami: 0 so‘m</h3>
+</div>
 
 <button class="btn" type="submit">Buyurtmani tasdiqlash</button>
+</form>
+</div>
+</section>
+
+<section class="extra-section" id="tracking">
+<h2 class="section-title">📦 Buyurtmani kuzatish</h2>
+<p>Buyurtma berilgandan keyin olingan raqamni kiriting.</p>
+<div class="promo-row">
+<input id="trackingNumber" placeholder="Masalan: SB12345678">
+<button class="btn" onclick="trackOrder()">Tekshirish</button>
+</div>
+<p id="trackingResult"></p>
+<p class="small-note">Demo kuzatuv ma’lumotlari buyurtma berilgan brauzerda saqlanadi.</p>
+</section>
+
+<section class="extra-section" id="reviews">
+<h2 class="section-title">⭐ Mijozlar sharhlari</h2>
+<form id="reviewForm" class="simple-form">
+<input id="reviewName" placeholder="Ismingiz" required>
+<select id="reviewRating">
+<option value="5">5 yulduz</option>
+<option value="4">4 yulduz</option>
+<option value="3">3 yulduz</option>
+<option value="2">2 yulduz</option>
+<option value="1">1 yulduz</option>
+</select>
+<textarea id="reviewText" placeholder="Fikringizni yozing..." required></textarea>
+<button class="btn" type="submit">Sharh yuborish</button>
+</form>
+<div id="reviewsList" class="reviews-list"></div>
+</section>
+
+<section class="extra-section" id="admin">
+<h2 class="section-title">👩‍💻 Demo admin panel</h2>
+<p class="small-note">Demo parol: <b>bijou-demo-2026</b>. Bu faqat namoyish uchun.</p>
+<div class="promo-row">
+<input id="adminPassword" type="password" placeholder="Admin paroli">
+<button class="btn" onclick="adminLogin()">Kirish</button>
+</div>
+
+<div id="adminArea" style="display:none">
+<h3>Buyurtmalar va holatini yangilash</h3>
+<div id="adminOrders"></div>
+
+<h3>Yangi mahsulot qo‘shish</h3>
+<form id="adminProductForm" class="simple-form">
+<input id="newProductName" placeholder="Mahsulot nomi" required>
+<input id="newProductPrice" type="number" min="1" placeholder="Narxi (so‘m)" required>
+<select id="newProductCategory">
+<option value="zirak">Zirak</option>
+<option value="uzuk">Uzuk</option>
+<option value="bilaguzuk">Bilaguzuk</option>
+<option value="marjon">Marjon</option>
+</select>
+<input id="newProductImage" type="url" placeholder="Rasm URL manzili" required>
+<button class="btn" type="submit">Mahsulot qo‘shish</button>
 </form>
 </div>
 </section>
@@ -210,232 +314,518 @@ placeholder="Mahsulot qidirish..." oninput="filterProducts()">
 <script>
 "use strict";
 
-// 40 TA MAHSULOT — HAR BIR KATEGORIYADAN 10 TADAN
 const products = [
+{id:1,name:"Elegant zirak",price:85000,cat:"zirak",img:"https://images.pexels.com/photos/7992684/pexels-photo-7992684.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:2,name:"Kristall zirak",price:95000,cat:"zirak",img:"https://images.pexels.com/photos/16055233/pexels-photo-16055233.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:3,name:"Nafis oltin zirak",price:110000,cat:"zirak",img:"https://images.pexels.com/photos/13595292/pexels-photo-13595292.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:4,name:"Marvarid zirak",price:125000,cat:"zirak",img:"https://images.pexels.com/photos/12145058/pexels-photo-12145058.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:5,name:"Klassik zirak",price:75000,cat:"zirak",img:"https://images.pexels.com/photos/12585697/pexels-photo-12585697.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:6,name:"Yulduzcha zirak",price:90000,cat:"zirak",img:"https://images.pexels.com/photos/7419523/pexels-photo-7419523.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:7,name:"Romantik zirak",price:105000,cat:"zirak",img:"https://images.pexels.com/photos/12194361/pexels-photo-12194361.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:8,name:"Luks zirak",price:145000,cat:"zirak",img:"https://images.pexels.com/photos/20943477/pexels-photo-20943477.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:9,name:"Mini zirak",price:65000,cat:"zirak",img:"https://images.pexels.com/photos/11139357/pexels-photo-11139357.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:10,name:"Shahona zirak",price:160000,cat:"zirak",img:"https://images.pexels.com/photos/33936420/pexels-photo-33936420.jpeg?auto=compress&cs=tinysrgb&w=800"},
 
-  // 10 TA ZIRAK
-  {id:1,name:"Elegant zirak",price:85000,cat:"zirak",img:"https://images.pexels.com/photos/7992684/pexels-photo-7992684.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:2,name:"Kristall zirak",price:95000,cat:"zirak",img:"https://images.pexels.com/photos/16055233/pexels-photo-16055233.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:3,name:"Nafis oltin zirak",price:110000,cat:"zirak",img:"https://images.pexels.com/photos/13595292/pexels-photo-13595292.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:4,name:"Marvarid zirak",price:125000,cat:"zirak",img:"https://images.pexels.com/photos/12145058/pexels-photo-12145058.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:5,name:"Klassik zirak",price:75000,cat:"zirak",img:"https://images.pexels.com/photos/12585697/pexels-photo-12585697.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:6,name:"Yulduzcha zirak",price:90000,cat:"zirak",img:"https://images.pexels.com/photos/7419523/pexels-photo-7419523.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:7,name:"Romantik zirak",price:105000,cat:"zirak",img:"https://images.pexels.com/photos/12194361/pexels-photo-12194361.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:8,name:"Luks zirak",price:145000,cat:"zirak",img:"https://images.pexels.com/photos/20943477/pexels-photo-20943477.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:9,name:"Mini zirak",price:65000,cat:"zirak",img:"https://images.pexels.com/photos/11139357/pexels-photo-11139357.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:10,name:"Shahona zirak",price:160000,cat:"zirak",img:"https://images.pexels.com/photos/33936420/pexels-photo-33936420.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:11,name:"Oltin bilaguzuk",price:120000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/38827915/pexels-photo-38827915.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:12,name:"Nafis bilaguzuk",price:135000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/28933801/pexels-photo-28933801.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:13,name:"Kristall bilaguzuk",price:145000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/28933800/pexels-photo-28933800.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:14,name:"Klassik bilaguzuk",price:95000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/34399145/pexels-photo-34399145.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:15,name:"Marvarid bilaguzuk",price:155000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/34399138/pexels-photo-34399138.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:16,name:"Zamonaviy bilaguzuk",price:110000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/34399141/pexels-photo-34399141.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:17,name:"Yurakcha bilaguzuk",price:125000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/34399065/pexels-photo-34399065.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:18,name:"Luks bilaguzuk",price:180000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/12194237/pexels-photo-12194237.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:19,name:"Minimal bilaguzuk",price:85000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/35270148/pexels-photo-35270148.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:20,name:"Shahona bilaguzuk",price:195000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/37401988/pexels-photo-37401988.jpeg?auto=compress&cs=tinysrgb&w=800"},
 
-  // 10 TA BILAGUZUK
-  {id:11,name:"Oltin bilaguzuk",price:120000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/38827915/pexels-photo-38827915.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:12,name:"Nafis bilaguzuk",price:135000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/28933801/pexels-photo-28933801.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:13,name:"Kristall bilaguzuk",price:145000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/28933800/pexels-photo-28933800.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:14,name:"Klassik bilaguzuk",price:95000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/34399145/pexels-photo-34399145.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:15,name:"Marvarid bilaguzuk",price:155000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/34399138/pexels-photo-34399138.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:16,name:"Zamonaviy bilaguzuk",price:110000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/34399141/pexels-photo-34399141.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:17,name:"Yurakcha bilaguzuk",price:125000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/34399065/pexels-photo-34399065.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:18,name:"Luks bilaguzuk",price:180000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/12194237/pexels-photo-12194237.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:19,name:"Minimal bilaguzuk",price:85000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/35270148/pexels-photo-35270148.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:20,name:"Shahona bilaguzuk",price:195000,cat:"bilaguzuk",img:"https://images.pexels.com/photos/37401988/pexels-photo-37401988.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:21,name:"Klassik uzuk",price:95000,cat:"uzuk",img:"https://images.pexels.com/photos/38909368/pexels-photo-38909368.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:22,name:"Olmos ko‘rinishidagi uzuk",price:180000,cat:"uzuk",img:"https://images.pexels.com/photos/15871502/pexels-photo-15871502.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:23,name:"Nafis uzuk",price:115000,cat:"uzuk",img:"https://images.pexels.com/photos/12320902/pexels-photo-12320902.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:24,name:"Yurakcha uzuk",price:105000,cat:"uzuk",img:"https://images.pexels.com/photos/30541177/pexels-photo-30541177.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:25,name:"Oltin rangli uzuk",price:130000,cat:"uzuk",img:"https://images.pexels.com/photos/7827851/pexels-photo-7827851.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:26,name:"Marvarid uzuk",price:145000,cat:"uzuk",img:"https://images.pexels.com/photos/4166457/pexels-photo-4166457.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:27,name:"Zamonaviy uzuk",price:90000,cat:"uzuk",img:"https://images.pexels.com/photos/30541174/pexels-photo-30541174.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:28,name:"Luks uzuk",price:210000,cat:"uzuk",img:"https://images.pexels.com/photos/37769382/pexels-photo-37769382.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:29,name:"Minimal uzuk",price:75000,cat:"uzuk",img:"https://images.pexels.com/photos/16274872/pexels-photo-16274872.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:30,name:"Shahona uzuk",price:250000,cat:"uzuk",img:"https://images.pexels.com/photos/17069421/pexels-photo-17069421.jpeg?auto=compress&cs=tinysrgb&w=800"},
 
-  // 10 TA UZUK
-  {id:21,name:"Klassik uzuk",price:95000,cat:"uzuk",img:"https://images.pexels.com/photos/38909368/pexels-photo-38909368.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:22,name:"Olmos ko‘rinishidagi uzuk",price:180000,cat:"uzuk",img:"https://images.pexels.com/photos/15871502/pexels-photo-15871502.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:23,name:"Nafis uzuk",price:115000,cat:"uzuk",img:"https://images.pexels.com/photos/12320902/pexels-photo-12320902.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:24,name:"Yurakcha uzuk",price:105000,cat:"uzuk",img:"https://images.pexels.com/photos/30541177/pexels-photo-30541177.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:25,name:"Oltin rangli uzuk",price:130000,cat:"uzuk",img:"https://images.pexels.com/photos/7827851/pexels-photo-7827851.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:26,name:"Marvarid uzuk",price:145000,cat:"uzuk",img:"https://images.pexels.com/photos/4166457/pexels-photo-4166457.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:27,name:"Zamonaviy uzuk",price:90000,cat:"uzuk",img:"https://images.pexels.com/photos/30541174/pexels-photo-30541174.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:28,name:"Luks uzuk",price:210000,cat:"uzuk",img:"https://images.pexels.com/photos/37769382/pexels-photo-37769382.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:29,name:"Minimal uzuk",price:75000,cat:"uzuk",img:"https://images.pexels.com/photos/16274872/pexels-photo-16274872.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:30,name:"Shahona uzuk",price:250000,cat:"uzuk",img:"https://images.pexels.com/photos/17069421/pexels-photo-17069421.jpeg?auto=compress&cs=tinysrgb&w=800"},
-
-  // 10 TA MARJON
-  {id:31,name:"Nafis marjon",price:150000,cat:"marjon",img:"https://images.pexels.com/photos/13292423/pexels-photo-13292423.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:32,name:"Oltin marjon",price:185000,cat:"marjon",img:"https://images.pexels.com/photos/8100401/pexels-photo-8100401.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:33,name:"Marvarid marjon",price:175000,cat:"marjon",img:"https://images.pexels.com/photos/33342839/pexels-photo-33342839.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:34,name:"Yurakcha marjon",price:125000,cat:"marjon",img:"https://images.pexels.com/photos/13292955/pexels-photo-13292955.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:35,name:"Kristall marjon",price:160000,cat:"marjon",img:"https://images.pexels.com/photos/19288675/pexels-photo-19288675.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:36,name:"Klassik marjon",price:140000,cat:"marjon",img:"https://images.pexels.com/photos/29013500/pexels-photo-29013500.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:37,name:"Zamonaviy marjon",price:155000,cat:"marjon",img:"https://images.pexels.com/photos/17368714/pexels-photo-17368714.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:38,name:"Luks marjon",price:220000,cat:"marjon",img:"https://images.pexels.com/photos/25283500/pexels-photo-25283500.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:39,name:"Minimal marjon",price:100000,cat:"marjon",img:"https://images.pexels.com/photos/12194386/pexels-photo-12194386.jpeg?auto=compress&cs=tinysrgb&w=800"},
-  {id:40,name:"Shahona marjon",price:250000,cat:"marjon",img:"https://images.pexels.com/photos/38702130/pexels-photo-38702130.jpeg?auto=compress&cs=tinysrgb&w=800"}
+{id:31,name:"Nafis marjon",price:150000,cat:"marjon",img:"https://images.pexels.com/photos/13292423/pexels-photo-13292423.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:32,name:"Oltin marjon",price:185000,cat:"marjon",img:"https://images.pexels.com/photos/8100401/pexels-photo-8100401.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:33,name:"Marvarid marjon",price:175000,cat:"marjon",img:"https://images.pexels.com/photos/33342839/pexels-photo-33342839.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:34,name:"Yurakcha marjon",price:125000,cat:"marjon",img:"https://images.pexels.com/photos/13292955/pexels-photo-13292955.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:35,name:"Kristall marjon",price:160000,cat:"marjon",img:"https://images.pexels.com/photos/19288675/pexels-photo-19288675.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:36,name:"Klassik marjon",price:140000,cat:"marjon",img:"https://images.pexels.com/photos/29013500/pexels-photo-29013500.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:37,name:"Zamonaviy marjon",price:155000,cat:"marjon",img:"https://images.pexels.com/photos/17368714/pexels-photo-17368714.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:38,name:"Luks marjon",price:220000,cat:"marjon",img:"https://images.pexels.com/photos/25283500/pexels-photo-25283500.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:39,name:"Minimal marjon",price:100000,cat:"marjon",img:"https://images.pexels.com/photos/12194386/pexels-photo-12194386.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:40,name:"Shahona marjon",price:250000,cat:"marjon",img:"https://images.pexels.com/photos/38702130/pexels-photo-38702130.jpeg?auto=compress&cs=tinysrgb&w=800"}
 ];
 
-let cart = [];
-let category = "all";
+const STORAGE={
+ cart:"sb_cart_v2",
+ favorites:"sb_favorites_v2",
+ orders:"sb_orders_v2",
+ reviews:"sb_reviews_v2",
+ extraProducts:"sb_extra_products_v2"
+};
+
+function readStore(key,fallback){
+ try{return JSON.parse(localStorage.getItem(key))??fallback}
+ catch{return fallback}
+}
+function saveStore(key,value){
+ localStorage.setItem(key,JSON.stringify(value));
+}
+
+let extraProducts=readStore(STORAGE.extraProducts,[]);
+let allProducts=[...products,...extraProducts];
+let cart=readStore(STORAGE.cart,[]);
+let favorites=readStore(STORAGE.favorites,[]);
+let category="all";
+let sortMode="default";
+let appliedPromo=false;
+
+const DELIVERY=20000;
+const GIFT_PRICE=10000;
 
 function formatPrice(price){
-return price.toLocaleString("uz-UZ")+" so‘m";
+ return Number(price).toLocaleString("uz-UZ")+" so‘m";
+}
+function subtotal(){
+ return cart.reduce((sum,p)=>sum+p.price*p.qty,0);
 }
 
 function displayProducts(list){
-const grid=document.getElementById("productGrid");
-grid.innerHTML="";
+ const grid=document.getElementById("productGrid");
+ grid.innerHTML="";
 
-if(!list.length){
-grid.innerHTML="<p>Mahsulot topilmadi.</p>";
-return;
-}
+ if(!list.length){
+  grid.textContent="Mahsulot topilmadi.";
+  return;
+ }
 
-list.forEach(p=>{
-const card=document.createElement("div");
-card.className="item";
-card.innerHTML=`
-<img src="${p.img}" alt="${p.name}" loading="lazy">
-<h3>${p.name}</h3>
-<p class="price">${formatPrice(p.price)}</p>
-<button class="btn" onclick="addToCart(${p.id})">
-Savatchaga qo‘shish
-</button>`;
-grid.appendChild(card);
-});
+ list.forEach(p=>{
+  const card=document.createElement("div");
+  card.className="item";
+
+  const img=document.createElement("img");
+  img.src=p.img;
+  img.alt=p.name;
+  img.loading="lazy";
+
+  const name=document.createElement("h3");
+  name.textContent=p.name;
+
+  const price=document.createElement("p");
+  price.className="price";
+  price.textContent=formatPrice(p.price);
+
+  const heart=document.createElement("button");
+  heart.className="heart-btn";
+  heart.textContent=favorites.includes(p.id)?"♥ Sevimlilarda":"♡ Sevimliga";
+  heart.onclick=()=>toggleFavorite(p.id);
+
+  const add=document.createElement("button");
+  add.className="btn";
+  add.textContent="Savatchaga qo‘shish";
+  add.onclick=()=>addToCart(p.id);
+
+  card.append(img,name,price,heart,add);
+  grid.appendChild(card);
+ });
 }
 
 function filterProducts(){
-const query=document.getElementById("search").value.toLowerCase();
-const result=products.filter(p=>
-(category==="all"||p.cat===category)&&
-p.name.toLowerCase().includes(query)
-);
-displayProducts(result);
+ const query=document.getElementById("search").value.trim().toLowerCase();
+
+ let result=allProducts.filter(p=>
+  (category==="all"||p.cat===category)&&
+  p.name.toLowerCase().includes(query)
+ );
+
+ if(sortMode==="cheap")result.sort((a,b)=>a.price-b.price);
+ if(sortMode==="expensive")result.sort((a,b)=>b.price-a.price);
+ if(sortMode==="name")result.sort((a,b)=>a.name.localeCompare(b.name,"uz"));
+
+ displayProducts(result);
 }
 
 function setCategory(cat,button){
-category=cat;
-document.querySelectorAll(".filters button").forEach(b=>
-b.classList.remove("active")
-);
-button.classList.add("active");
-filterProducts();
+ category=cat;
+ document.querySelectorAll(".filters button").forEach(b=>b.classList.remove("active"));
+ button.classList.add("active");
+ filterProducts();
+}
+
+function toggleFavorite(id){
+ favorites=favorites.includes(id)
+  ?favorites.filter(x=>x!==id)
+  :[...favorites,id];
+
+ saveStore(STORAGE.favorites,favorites);
+ document.getElementById("favoriteCount").textContent=favorites.length;
+ filterProducts();
+}
+
+function showFavorites(){
+ category="all";
+ document.getElementById("search").value="";
+ document.querySelectorAll(".filters button").forEach(b=>b.classList.remove("active"));
+ document.querySelector('.filters button[onclick*="all"]').classList.add("active");
+
+ displayProducts(allProducts.filter(p=>favorites.includes(p.id)));
+ document.getElementById("products").scrollIntoView({behavior:"smooth"});
 }
 
 function addToCart(id){
-const product=products.find(p=>p.id===id);
-if(!product)return;
+ const product=allProducts.find(p=>p.id===id);
+ if(!product)return;
 
-const existing=cart.find(p=>p.id===id);
-if(existing){
-existing.qty++;
-}else{
-cart.push({...product,qty:1});
-}
-renderCart();
-alert(product.name+" savatchaga qo‘shildi!");
+ const existing=cart.find(p=>p.id===id);
+ if(existing)existing.qty++;
+ else cart.push({...product,qty:1});
+
+ saveStore(STORAGE.cart,cart);
+ renderCart();
 }
 
 function renderCart(){
-document.getElementById("cartCount").textContent=
-cart.reduce((sum,p)=>sum+p.qty,0);
+ document.getElementById("cartCount").textContent=
+  cart.reduce((sum,p)=>sum+p.qty,0);
 
-const box=document.getElementById("cartItems");
-box.innerHTML="";
+ const box=document.getElementById("cartItems");
+ box.innerHTML="";
 
-if(!cart.length){
-box.innerHTML="<p>Savatchangiz hozircha bo‘sh.</p>";
-}
+ if(!cart.length)box.textContent="Savatchangiz hozircha bo‘sh.";
 
-cart.forEach(p=>{
-const row=document.createElement("div");
-row.className="cart-row";
-row.innerHTML=`
-<div>
-<b>${p.name}</b><br>
-${formatPrice(p.price)} × ${p.qty}
-</div>
-<div>
-<button onclick="changeQty(${p.id},-1)">−</button>
-<button onclick="changeQty(${p.id},1)">+</button>
-<button onclick="removeItem(${p.id})">✕</button>
-</div>`;
-box.appendChild(row);
-});
+ cart.forEach(p=>{
+  const row=document.createElement("div");
+  row.className="cart-row";
 
-const total=cart.reduce((sum,p)=>sum+p.price*p.qty,0);
-document.getElementById("total").textContent=
-"Jami: "+formatPrice(total);
+  const info=document.createElement("div");
+  info.textContent=`${p.name} — ${formatPrice(p.price)} × ${p.qty}`;
+
+  const controls=document.createElement("div");
+
+  const minus=document.createElement("button");
+  minus.textContent="−";
+  minus.onclick=()=>changeQty(p.id,-1);
+
+  const plus=document.createElement("button");
+  plus.textContent="+";
+  plus.onclick=()=>changeQty(p.id,1);
+
+  const remove=document.createElement("button");
+  remove.textContent="✕";
+  remove.onclick=()=>removeItem(p.id);
+
+  controls.append(minus,plus,remove);
+  row.append(info,controls);
+  box.appendChild(row);
+ });
+
+ document.getElementById("total").textContent=
+  "Mahsulotlar: "+formatPrice(subtotal());
+
+ updateOrderTotal();
 }
 
 function changeQty(id,amount){
-const item=cart.find(p=>p.id===id);
-if(!item)return;
+ const item=cart.find(p=>p.id===id);
+ if(!item)return;
 
-item.qty+=amount;
-if(item.qty<=0){
-cart=cart.filter(p=>p.id!==id);
-}
-renderCart();
+ item.qty+=amount;
+ if(item.qty<=0)cart=cart.filter(p=>p.id!==id);
+
+ saveStore(STORAGE.cart,cart);
+ renderCart();
 }
 
 function removeItem(id){
-cart=cart.filter(p=>p.id!==id);
-renderCart();
+ cart=cart.filter(p=>p.id!==id);
+ saveStore(STORAGE.cart,cart);
+ renderCart();
 }
 
 function showCart(){
-const box=document.getElementById("cartBox");
-box.style.display=box.style.display==="block"?"none":"block";
-renderCart();
+ const box=document.getElementById("cartBox");
+ box.style.display=box.style.display==="block"?"none":"block";
+ renderCart();
 }
 
 function checkout(){
-if(!cart.length){
-alert("Avval savatchaga mahsulot qo‘shing!");
-return;
+ if(!cart.length){
+  alert("Avval savatchaga mahsulot qo‘shing!");
+  return;
+ }
+
+ document.getElementById("checkoutForm").style.display="block";
+ document.getElementById("checkoutForm").scrollIntoView({
+  behavior:"smooth",
+  block:"center"
+ });
+ updateOrderTotal();
 }
-document.getElementById("checkoutForm").style.display="block";
-document.getElementById("checkoutForm").scrollIntoView({
-behavior:"smooth",
-block:"center"
-});
+
+function applyPromo(){
+ const code=document.getElementById("promoCode").value.trim().toUpperCase();
+ const message=document.getElementById("promoMessage");
+
+ if(code==="SEVINCH10"){
+  appliedPromo=true;
+  message.textContent="Promo-kod qabul qilindi! 10% chegirma qo‘llandi.";
+  message.style.color="green";
+ }else{
+  appliedPromo=false;
+  message.textContent="Promo-kod noto‘g‘ri.";
+  message.style.color="#b00020";
+ }
+
+ updateOrderTotal();
+}
+
+function updateOrderTotal(){
+ const gift=document.getElementById("giftWrap").checked?GIFT_PRICE:0;
+ const discount=appliedPromo?Math.round(subtotal()*0.10):0;
+ const delivery=cart.length?DELIVERY:0;
+ const final=subtotal()+delivery+gift-discount;
+
+ document.getElementById("deliveryInfo").textContent=
+  "Yetkazib berish: "+formatPrice(delivery);
+
+ document.getElementById("giftInfo").textContent=
+  "Sovg‘a qadoqlash: "+formatPrice(gift);
+
+ document.getElementById("finalTotal").textContent=
+  "Chegirma: "+formatPrice(discount)+" | Jami: "+formatPrice(final);
+}
+
+function getOrders(){
+ return readStore(STORAGE.orders,[]);
 }
 
 function submitOrder(event){
-event.preventDefault();
+ event.preventDefault();
 
-if(!cart.length){
-alert("Savatchangiz bo‘sh!");
-return;
+ if(!cart.length){
+  alert("Savatchangiz bo‘sh!");
+  return;
+ }
+
+ const val=id=>document.getElementById(id).value.trim();
+
+ const name=val("customerName");
+ const phone=val("customerPhone");
+ const city=val("customerCity");
+ const district=val("customerDistrict");
+ const address=val("customerAddress");
+
+ if(!name||!phone||!city||!district||!address){
+  alert("Majburiy maydonlarni to‘ldiring.");
+  return;
+ }
+
+ const gift=document.getElementById("giftWrap").checked?GIFT_PRICE:0;
+ const discount=appliedPromo?Math.round(subtotal()*0.10):0;
+
+ const order={
+  number:"SB"+Date.now().toString().slice(-8),
+  name,
+  phone,
+  telegram:val("customerTelegram"),
+  phone2:val("customerPhone2"),
+  city,
+  district,
+  address,
+  landmark:val("customerLandmark"),
+  comment:val("customerComment"),
+  items:cart.map(p=>({...p})),
+  subtotal:subtotal(),
+  delivery:DELIVERY,
+  gift,
+  discount,
+  total:subtotal()+DELIVERY+gift-discount,
+  payment:"Yetkazib berilganda naqd pul",
+  status:"Qabul qilindi",
+  date:new Date().toLocaleString("uz-UZ")
+ };
+
+ const orders=getOrders();
+ orders.unshift(order);
+ saveStore(STORAGE.orders,orders);
+
+ alert(
+  "Buyurtmangiz qabul qilindi!\n"+
+  "Buyurtma raqami: "+order.number+
+  "\nJami: "+formatPrice(order.total)+
+  "\nBuyurtma raqamini saqlab qo‘ying."
+ );
+
+ cart=[];
+ saveStore(STORAGE.cart,cart);
+ renderCart();
+
+ event.target.reset();
+ appliedPromo=false;
+
+ document.getElementById("promoMessage").textContent="";
+ document.getElementById("checkoutForm").style.display="none";
+ document.getElementById("trackingNumber").value=order.number;
 }
 
-const name=document.getElementById("customerName").value.trim();
-const phone=document.getElementById("customerPhone").value.trim();
-const city=document.getElementById("customerCity").value.trim();
-const district=document.getElementById("customerDistrict").value.trim();
-const address=document.getElementById("customerAddress").value.trim();
-const landmark=document.getElementById("customerLandmark").value.trim();
-const comment=document.getElementById("customerComment").value.trim();
+function trackOrder(){
+ const number=document.getElementById("trackingNumber").value.trim().toUpperCase();
+ const order=getOrders().find(o=>o.number.toUpperCase()===number);
+ const result=document.getElementById("trackingResult");
 
-if(!name||!phone||!city||!district||!address){
-alert("Iltimos, barcha majburiy maydonlarni to‘ldiring!");
-return;
+ if(order){
+  result.textContent=
+   `Buyurtma: ${order.number} | Holati: ${order.status} | Sana: ${order.date} | Jami: ${formatPrice(order.total)}`;
+ }else{
+  result.textContent="Bu brauzerda bunday buyurtma topilmadi. Buyurtma raqamini tekshiring.";
+ }
 }
 
-const total=cart.reduce((sum,p)=>sum+p.price*p.qty,0);
+function addReview(event){
+ event.preventDefault();
 
-const items=cart.map(p=>
-`${p.name} — ${p.qty} dona — ${formatPrice(p.price*p.qty)}`
-).join("\n");
+ const name=document.getElementById("reviewName").value.trim();
+ const rating=Number(document.getElementById("reviewRating").value);
+ const comment=document.getElementById("reviewText").value.trim();
 
-const message=
-"🌸 SEVINCH BIJOU — YANGI BUYURTMA\n\n"+
-"Ism: "+name+"\n"+
-"Telefon: "+phone+"\n"+
-"Viloyat/Shahar: "+city+"\n"+
-"Tuman: "+district+"\n"+
-"Manzil: "+address+"\n"+
-"Mo‘ljal: "+(landmark||"Ko‘rsatilmagan")+"\n"+
-"Izoh: "+(comment||"Yo‘q")+"\n\n"+
-"MAHSULOTLAR:\n"+items+"\n\n"+
-"UMUMIY TO‘LOV: "+formatPrice(total);
+ if(!name||!comment)return;
 
-alert("Buyurtma ma'lumotlari tayyorlandi.\n\n"+message);
-console.log(message);
+ const reviews=readStore(STORAGE.reviews,[]);
+ reviews.unshift({
+  name,
+  rating,
+  comment,
+  date:new Date().toLocaleDateString("uz-UZ")
+ });
+
+ saveStore(STORAGE.reviews,reviews);
+ event.target.reset();
+ showReviews();
 }
 
-displayProducts(products);
+function showReviews(){
+ const list=document.getElementById("reviewsList");
+ list.innerHTML="";
+
+ const reviews=readStore(STORAGE.reviews,[]);
+
+ if(!reviews.length){
+  list.textContent="Hozircha sharhlar yo‘q. Birinchi sharhni siz qoldiring!";
+  return;
+ }
+
+ reviews.forEach(r=>{
+  const card=document.createElement("div");
+  card.className="review-card";
+
+  const title=document.createElement("b");
+  title.textContent=`${r.name} — ${"★".repeat(r.rating)}${"☆".repeat(5-r.rating)}`;
+
+  const body=document.createElement("p");
+  body.textContent=r.comment;
+
+  const date=document.createElement("small");
+  date.textContent=r.date;
+
+  card.append(title,body,date);
+  list.appendChild(card);
+ });
+}
+
+function adminLogin(){
+ const password=document.getElementById("adminPassword").value;
+
+ if(password!=="bijou-demo-2026"){
+  alert("Parol noto‘g‘ri.");
+  return;
+ }
+
+ document.getElementById("adminArea").style.display="block";
+ renderAdmin();
+}
+
+function renderAdmin(){
+ const list=document.getElementById("adminOrders");
+ list.innerHTML="";
+
+ getOrders().forEach(order=>{
+  const row=document.createElement("div");
+  row.className="admin-order";
+
+  const info=document.createElement("p");
+  info.textContent=
+   `${order.number} — ${order.name} — ${formatPrice(order.total)} — ${order.status}`;
+
+  const select=document.createElement("select");
+
+  ["Qabul qilindi","Tayyorlanmoqda","Yo‘lda","Yetkazildi","Bekor qilindi"].forEach(status=>{
+   const option=document.createElement("option");
+   option.value=status;
+   option.textContent=status;
+   select.appendChild(option);
+  });
+
+  select.value=order.status;
+
+  select.onchange=()=>{
+   const orders=getOrders();
+   const target=orders.find(o=>o.number===order.number);
+
+   if(target){
+    target.status=select.value;
+    saveStore(STORAGE.orders,orders);
+   }
+  };
+
+  row.append(info,select);
+  list.appendChild(row);
+ });
+
+ if(!getOrders().length){
+  list.textContent="Hozircha buyurtmalar yo‘q.";
+ }
+}
+
+function adminAddProduct(event){
+ event.preventDefault();
+
+ const name=document.getElementById("newProductName").value.trim();
+ const price=Number(document.getElementById("newProductPrice").value);
+ const cat=document.getElementById("newProductCategory").value;
+ const img=document.getElementById("newProductImage").value.trim();
+
+ if(!name||!price||!img)return;
+
+ const item={id:Date.now(),name,price,cat,img};
+
+ extraProducts.push(item);
+ allProducts=[...products,...extraProducts];
+
+ saveStore(STORAGE.extraProducts,extraProducts);
+ event.target.reset();
+ filterProducts();
+
+ alert("Mahsulot qo‘shildi.");
+}
+
+document.getElementById("giftWrap").addEventListener("change",updateOrderTotal);
+document.getElementById("sortSelect").addEventListener("change",event=>{
+ sortMode=event.target.value;
+ filterProducts();
+});
+document.getElementById("reviewForm").addEventListener("submit",addReview);
+document.getElementById("adminProductForm").addEventListener("submit",adminAddProduct);
+
+document.getElementById("favoriteCount").textContent=favorites.length;
+
+displayProducts(allProducts);
 renderCart();
-</script>
+showReviews();
 
+</script>
 </body>
 </html>
